@@ -162,7 +162,7 @@ if (footerCopy) {
     tabs.forEach((tab) => {
       const match = tab.dataset.section === sectionName;
       tab.classList.toggle('is-active', match);
-      if (match) tab.setAttribute('aria-current','location');
+      if (match) tab.setAttribute('aria-current', 'location');
       else tab.removeAttribute('aria-current');
     });
   };
@@ -182,8 +182,8 @@ if (footerCopy) {
     }
     setActive('home');
   };
-  window.addEventListener('scroll', scrollTracker, {passive:true});
-  window.addEventListener('resize', scrollTracker, {passive:true});
+  window.addEventListener('scroll', scrollTracker, { passive: true });
+  window.addEventListener('resize', scrollTracker, { passive: true });
   scrollTracker();
 })();
 
